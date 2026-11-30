@@ -2,7 +2,7 @@
   "title": "HuangDapao API Catalog",
   "base_url": "https://api.huangdapao.com",
   "health_endpoint": "/health",
-  "generated_at": "2026-11-29 13:58:43",
+  "generated_at": "2026-11-30 14:36:59",
   "apis": [
     {
       "id": "margin_total_merged",
@@ -15,11 +15,11 @@
       "file": "apis/margin_total_merged.json",
       "show_in_catalog": true,
       "stats": {
-        "row_count": 7589,
+        "row_count": 7590,
         "min_date": "2010-03-31",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:18"
+        "updated_at": "2026-11-30 14:36:32"
       }
     },
     {
@@ -33,11 +33,11 @@
       "file": "apis/szse_margin_total.json",
       "show_in_catalog": true,
       "stats": {
-        "row_count": 3542,
+        "row_count": 3543,
         "min_date": "2012-05-02",
-        "max_date": "2026-11-26",
+        "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:18"
+        "updated_at": "2026-11-30 14:36:32"
       }
     },
     {
@@ -55,7 +55,7 @@
         "min_date": "2010-03-31",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:19"
+        "updated_at": "2026-11-30 14:36:32"
       }
     },
     {
@@ -69,11 +69,11 @@
       "file": "apis/szse_margin_detail.json",
       "show_in_catalog": true,
       "stats": {
-        "row_count": 3267457,
+        "row_count": 3269576,
         "min_date": "2012-05-02",
-        "max_date": "2026-11-26",
+        "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:19"
+        "updated_at": "2026-11-30 14:36:33"
       }
     },
     {
@@ -91,7 +91,7 @@
         "min_date": "2010-03-31",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:20"
+        "updated_at": "2026-11-30 14:36:33"
       }
     },
     {
@@ -105,9 +105,9 @@
       "file": "apis/global_market_daily.json",
       "show_in_catalog": true,
       "stats": {
-        "row_count": 199571,
+        "row_count": 199582,
         "min_date": "1999-12-30",
-        "max_date": "2026-11-27",
+        "max_date": "2026-11-30",
         "options": {
           "symbol": [
             {
@@ -236,7 +236,7 @@
             }
           ]
         },
-        "updated_at": "2026-11-29 13:58:42"
+        "updated_at": "2026-11-30 14:36:58"
       }
     },
     {
@@ -357,7 +357,7 @@
             }
           ]
         },
-        "updated_at": "2026-11-29 13:58:42"
+        "updated_at": "2026-11-30 14:36:58"
       }
     },
     {
@@ -375,7 +375,7 @@
         "min_date": "2014-11-18",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:42"
+        "updated_at": "2026-11-30 14:36:58"
       }
     },
     {
@@ -393,7 +393,7 @@
         "min_date": "2016-12-05",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:42"
+        "updated_at": "2026-11-30 14:36:58"
       }
     },
     {
@@ -518,7 +518,7 @@
             }
           ]
         },
-        "updated_at": "2026-11-29 13:58:42"
+        "updated_at": "2026-11-30 14:36:59"
       }
     },
     {
@@ -536,7 +536,7 @@
         "min_date": "2015-11-30",
         "max_date": "2026-11-06",
         "options": {},
-        "updated_at": "2026-11-29 13:58:43"
+        "updated_at": "2026-11-30 14:36:59"
       }
     },
     {
@@ -554,7 +554,7 @@
         "min_date": "2023-05-29",
         "max_date": "2026-11-13",
         "options": {},
-        "updated_at": "2026-11-29 13:58:43"
+        "updated_at": "2026-11-30 14:36:59"
       }
     },
     {
@@ -572,7 +572,7 @@
         "min_date": "2023-05-26",
         "max_date": "2026-11-13",
         "options": {},
-        "updated_at": "2026-11-29 13:58:43"
+        "updated_at": "2026-11-30 14:36:59"
       }
     },
     {
@@ -609,7 +609,7 @@
             }
           ]
         },
-        "updated_at": "2026-11-29 13:58:43"
+        "updated_at": "2026-11-30 14:36:59"
       }
     },
     {
@@ -623,11 +623,11 @@
       "file": "apis/szse_etf_shares.json",
       "show_in_catalog": true,
       "stats": {
-        "row_count": 208870,
+        "row_count": 208869,
         "min_date": "2025-07-18",
         "max_date": "2026-11-27",
         "options": {},
-        "updated_at": "2026-11-29 13:58:43"
+        "updated_at": "2026-11-30 14:36:59"
       }
     }
   ]
