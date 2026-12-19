@@ -21,7 +21,7 @@
       "type": "date",
       "required": true,
       "label": "结束日期",
-      "default": "2026-12-17"
+      "default": "2026-12-18"
     },
     {
       "name": "offset",
@@ -74,9 +74,9 @@
     }
   ],
   "stats": {
-    "row_count": 5150,
+    "row_count": 5175,
     "min_date": "2026-02-24",
-    "max_date": "2026-12-17",
+    "max_date": "2026-12-18",
     "options": {
       "term_year": [
         {
@@ -181,7 +181,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-18 12:13:16"
+    "updated_at": "2026-12-19 12:07:30"
   },
   "hidden_params": []
 }
