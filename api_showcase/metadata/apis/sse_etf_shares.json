@@ -21,7 +21,7 @@
       "type": "date",
       "required": true,
       "label": "结束日期",
-      "default": "2026-12-28"
+      "default": "2026-12-29"
     },
     {
       "name": "offset",
@@ -80,9 +80,9 @@
     }
   ],
   "stats": {
-    "row_count": 989442,
+    "row_count": 990397,
     "min_date": "2012-01-04",
-    "max_date": "2026-12-28",
+    "max_date": "2026-12-29",
     "options": {
       "etf_type": [
         {
@@ -103,7 +103,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-29 14:13:03"
+    "updated_at": "2026-12-30 13:14:36"
   },
   "hidden_params": []
 }
